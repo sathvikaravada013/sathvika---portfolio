@@ -3,79 +3,137 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sathvika Ravada | Student Portfolio</title>
+<title>Sathvika Ravada | Portfolio</title>
 <style>
-:root{--ink:#17233b;--muted:#65718a;--blue:#3157d5;--cyan:#dceaff;--paper:#f7f9ff;--line:#e4e9f4}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
-header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
-nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--blue)}
-nav ul{display:flex;gap:22px;list-style:none;padding:0;margin:0;font-size:14px;color:var(--muted)}
-.hero{padding:88px 0 70px;background:radial-gradient(circle at 85% 20%,#dceaff 0,transparent 30%),linear-gradient(135deg,#f7f9ff,#eef3ff)}
-.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:40px}
-.eyebrow{color:var(--blue);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(40px,6vw,66px);line-height:1.08;margin:14px 0}
-h1 span{color:var(--blue)}.intro{font-size:18px;color:var(--muted);max-width:650px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-block;padding:12px 19px;border-radius:10px;background:var(--blue);color:white;font-weight:700;font-size:14px}
-.btn.alt{background:white;color:var(--blue);border:1px solid #cbd7ff}
-.profile-card{background:white;border:1px solid var(--line);padding:28px;border-radius:22px;box-shadow:0 18px 45px #233b7612}
-.avatar{height:100px;width:100px;border-radius:24px;background:linear-gradient(135deg,#3157d5,#78a8ff);display:grid;place-items:center;color:white;font-size:38px;font-weight:800;margin-bottom:18px}
-.profile-card h2{margin:0 0 4px;font-size:23px}.muted{color:var(--muted)}
-.meta{font-size:14px;margin-top:14px}.meta strong{display:block;color:var(--ink)}
-section{padding:68px 0}.section-head{margin-bottom:28px}.section-head small{color:var(--blue);font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
-h2{font-size:30px;line-height:1.2;margin:7px 0 10px}.section-head p{color:var(--muted);margin:0;max-width:680px}
-.about{display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:start}
-.panel,.card{background:white;border:1px solid var(--line);border-radius:17px;padding:24px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.stat{padding:18px;background:#f1f5ff;border-radius:13px}.stat b{display:block;font-size:27px;color:var(--blue)}.stat span{font-size:13px;color:var(--muted)}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 13px;border-radius:999px;background:#edf2ff;color:#2848ae;font-size:14px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin-top:15px;font-size:12px;font-weight:800;color:#3157d5;background:#edf2ff;padding:5px 9px;border-radius:7px}
-.timeline{border-left:2px solid #cdd9ff;margin-left:8px;padding-left:22px}.timeline-item{position:relative;margin:0 0 22px}.timeline-item:before{content:"";position:absolute;left:-30px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--blue);border:3px solid white;box-shadow:0 0 0 2px #cdd9ff}
-.contact{background:#17233b;color:white}.contact .section-head p{color:#c4cde0}.contact-card{background:#223251;border:1px solid #344767;border-radius:16px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contact-card p{margin:3px 0;color:#d5def0}.contact a{color:white;text-decoration:underline;text-underline-offset:3px}
-footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
-@media(max-width:720px){nav ul{gap:10px;font-size:12px}.hero{padding:58px 0}.hero-grid,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.profile-card{max-width:440px}section{padding:50px 0}}
-@media(max-width:480px){nav{height:auto;min-height:62px;align-items:flex-start;padding:15px 0;flex-direction:column}nav ul{flex-wrap:wrap}.intro{font-size:16px}}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7ff;color:#17233b;line-height:1.7}
+header{background:#173b9c;color:white;padding:18px 8%;position:sticky;top:0}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
+.logo{font-size:22px;font-weight:bold}
+.hero{background:linear-gradient(135deg,#173b9c,#5685ed);color:white;padding:75px 8%;text-align:center}
+.hero h1{font-size:45px;margin:10px}
+.hero p{font-size:18px}
+.btn{display:inline-block;background:white;color:#173b9c;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin:10px}
+section{padding:55px 8%;max-width:1100px;margin:auto}
+h2{color:#214db8;font-size:28px}
+.card{background:white;padding:22px;margin:15px 0;border-radius:14px;box-shadow:0 4px 16px #00000010}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.skill{display:inline-block;background:#dce7ff;color:#173b9c;padding:9px 16px;border-radius:20px;margin:6px;font-weight:bold}
+.number{font-size:30px;color:#214db8;font-weight:bold}
+footer{background:#173b9c;color:white;text-align:center;padding:20px}
+.email{color:#214db8;font-weight:bold}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#home">SATHVIKA<span>.</span></a>
-  <ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#activities">Activities</a></li><li><a href="#contact">Contact</a></li></ul>
-</nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
- <div><div class="eyebrow">B.Tech · Computer Science & Engineering</div>
- <h1>Hello, I'm<br><span>Sathvika Ravada.</span></h1>
- <p class="intro">A second-year B.Tech CSE student at NSRIT, learning programming and building my skills through projects, hackathons, and college activities.</p>
- <div class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn alt" href="#contact">Contact me</a></div></div>
- <aside class="profile-card"><div class="avatar">SR</div><h2>Sathvika Ravada</h2><div class="muted">Student · Aspiring Developer</div>
- <div class="meta"><strong>College</strong>NSRIT</div><div class="meta"><strong>Branch</strong>Computer Science & Engineering</div><div class="meta"><strong>Academic year</strong>B.Tech · 2nd Year</div></aside>
-</div></section>
-<section id="about"><div class="wrap"><div class="section-head"><small>About me</small><h2>Learning, building and improving.</h2></div>
-<div class="about"><div class="panel"><p>I am a second-year B.Tech student in Computer Science and Engineering at NSRIT. I am interested in programming and technology. I am currently learning languages and web technologies such as C, Java, Python, HTML and CSS.</p><p>I enjoy taking part in technical and cultural activities, exploring new ideas, and working on projects. Every project gives me an opportunity to learn something new, understand problems, and improve my skills.</p></div>
-<div class="stats"><div class="stat"><b>8.58</b><span>CGPA</span></div><div class="stat"><b>10</b><span>Hackathons participated</span></div><div class="stat"><b>4</b><span>Hackathon certificates</span></div><div class="stat"><b>5</b><span>Projects attempted</span></div></div></div>
-</div></section>
-<section id="skills" style="background:#eef3ff"><div class="wrap"><div class="section-head"><small>My skills</small><h2>Technical skills</h2><p>Currently learning and practising these technologies, mainly at a beginner level.</p></div>
-<div class="skills"><span class="chip">C</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><small>Project journey</small><h2>Projects and ideas</h2><p>I have attempted five projects so far. Three were successful, and two did not work as expected; I treat both outcomes as learning experiences.</p></div>
+
+<header>
+<nav>
+<div class="logo">SATHVIKA.</div>
+<div>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#activities">Activities</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Hello, I'm Sathvika Ravada</h1>
+<h3>Computer Science Engineering Student</h3>
+<p>B.Tech 2nd Year | NSRIT</p>
+<p>Learning Technology • Building Projects • Exploring Ideas</p>
+<a class="btn" href="#about">Explore My Portfolio</a>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>My name is Sathvika Ravada. I am a second-year B.Tech student in Computer Science and Engineering at NSRIT. I am interested in programming, technology and learning new skills.</p>
+<p>I enjoy participating in hackathons, college activities and project development. I believe every project gives me a chance to learn and improve my knowledge.</p>
+</div>
 <div class="grid">
- <article class="card"><h3>Smart Food Ordering System</h3><p>A proposed system to help students view food items and place orders more conveniently.</p><span class="tag">Project idea</span></article>
- <article class="card"><h3>Smart Hospital Management System</h3><p>A proposed system to organise hospital information and make common services easier to manage.</p><span class="tag">Project idea</span></article>
- <article class="card"><h3>Online Quiz System</h3><p>A proposed platform where students can attend quizzes and check their results.</p><span class="tag">Project idea</span></article>
- <article class="card"><h3>College Student Information System</h3><p>A proposed application to maintain and access student details in an organised way.</p><span class="tag">Project idea</span></article>
-</div></div></section>
-<section id="activities" style="background:#eef3ff"><div class="wrap"><div class="section-head"><small>Beyond academics</small><h2>Activities & achievements</h2></div>
-<div class="panel"><div class="timeline">
- <div class="timeline-item"><h3>Hackathon participation</h3><p class="muted">Participated in 10 hackathons and received 4 hackathon certificates.</p></div>
- <div class="timeline-item"><h3>Technical activities</h3><p class="muted">Taking part in technical activities and learning opportunities to improve problem-solving and programming skills.</p></div>
- <div class="timeline-item"><h3>Cultural activities</h3><p class="muted">Participating in cultural events and college activities while developing confidence and teamwork.</p></div>
-</div></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="section-head"><small>Get in touch</small><h2>Let's connect.</h2><p>Feel free to contact me for student projects, learning opportunities, or collaboration.</p></div>
-<div class="contact-card"><div><strong>Email</strong><p><a href="mailto:sathvikaravada013@gmail.com">sathvikaravada013@gmail.com</a></p></div><a class="btn" href="mailto:sathvikaravada013@gmail.com">Send an email</a></div></div></section>
-</main>
-<footer>© 2026 Sathvika Ravada · Student Portfolio</footer>
-</body></html>
+<div class="card"><div class="number">8.58</div>CGPA</div>
+<div class="card"><div class="number">10</div>Hackathons Participated</div>
+<div class="card"><div class="number">4</div>Hackathon Certificates</div>
+<div class="card"><div class="number">5</div>Projects Attempted</div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<h3>Bachelor of Technology (B.Tech)</h3>
+<p><b>College:</b> Nadimpalli Satyanarayana Raju Institute of Technology (NSRIT)</p>
+<p><b>Branch:</b> Computer Science and Engineering (CSE)</p>
+<p><b>Year:</b> Second Year</p>
+<p><b>CGPA:</b> 8.58</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="card">
+<span class="skill">C</span>
+<span class="skill">Java</span>
+<span class="skill">Python</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<p>I am continuously practising these technologies and improving my programming knowledge.</p>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects & Ideas</h2>
+<div class="grid">
+<div class="card">
+<h3>Smart Food Ordering System</h3>
+<p>A system idea that helps students view food items and place orders easily.</p>
+</div>
+<div class="card">
+<h3>Smart Hospital Management System</h3>
+<p>A project idea to organise hospital information and simplify common services.</p>
+</div>
+<div class="card">
+<h3>Online Quiz System</h3>
+<p>A platform idea where students can attend quizzes and view their results.</p>
+</div>
+<div class="card">
+<h3>College Student Information System</h3>
+<p>An application idea to organise and manage student information.</p>
+</div>
+</div>
+<p class="card">I have attempted 5 projects. 3 were successful and 2 did not work as expected. Each experience helped me learn new things.</p>
+</section>
+
+<section id="activities">
+<h2>Activities & Achievements</h2>
+<div class="card">
+<h3>Hackathon Participation</h3>
+<p>Participated in 10 hackathons and received 4 hackathon certificates.</p>
+<h3>Technical Activities</h3>
+<p>Participating in technical activities and learning opportunities to improve my skills.</p>
+<h3>Cultural Activities</h3>
+<p>Taking part in college cultural events and activities to develop confidence and teamwork.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="card">
+<p><b>Name:</b> Sathvika Ravada</p>
+<p><b>Email:</b> <a class="email" href="mailto:sathvikaravada013@gmail.com">sathvikaravada013@gmail.com</a></p>
+<p>Feel free to contact me for student projects, learning and collaboration.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Sathvika Ravada | My Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
